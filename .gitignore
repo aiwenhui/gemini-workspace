@@ -1,0 +1,36 @@
+# ===== 机密与配置（public 仓库，必须忽略）=====
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/
+!**/.env.example
+
+# ===== 依赖与构建产物 =====
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+target/
+*.egg-info/
+
+# ===== 工具与缓存 =====
+.mimosa/
+.zcode/
+.claude/
+.gemini/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 日志与临时文件 =====
+*.log
+tmp/
+.DS_Store
+Thumbs.db
+desktop.ini
