@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qwenwork-mcp-starter-none": {
+      "type": "http",
+      "url": "https://api.example.com/mcp",
+      "auth_type": "none"
+    }
+  }
+}

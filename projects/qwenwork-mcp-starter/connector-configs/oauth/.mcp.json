@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qwenwork-mcp-starter-oauth": {
+      "type": "http",
+      "url": "https://api.example.com/mcp",
+      "auth_type": "oauth"
+    }
+  }
+}

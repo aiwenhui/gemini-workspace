@@ -1,0 +1,10 @@
+{
+  "server_key": "qwenwork-mcp-starter-apikey",
+  "display_name": "QwenWork MCP Starter (API Key)",
+  "display_name_cn": "千问办公 MCP 脚手架（API Key）",
+  "description": "Python FastAPI MCP 连接器示例服务（API Key 鉴权模式）。用户配置服务商分配的 API Key 后，即可通过 MCP 工具或 RESTful API 查询、创建及管理订单。",
+  "version": "1.0.0",
+  "provider_name": "[请填写提供方名称]",
+  "category_code": "developer_tools",
+  "tags": ["订单查询", "API Key", "MCP脚手架"]
+}
